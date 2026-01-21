@@ -1,0 +1,10 @@
+.Rhistory
+.RData
+.Rproj.user
+.Rproj
+.Ruserdata
+.DS_Store
+output/
+data/*.rds
+data/*.csv
+app/*.rds
