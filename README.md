@@ -1,6 +1,6 @@
 # When to repeat a biomarker test? Decomposing sources of variation from conditionally repeated measurements
 
-This repository accompanies the manuscript titled **When to repeat a biomarker test? Decomposing sources of variation from conditionally repeated measurements** and provides code using synthetic data. The scripts generate synthetic datasets, run model recovery and cross-validation, and creates the figures used in the manuscript examples.
+This repository accompanies the manuscript titled **When to repeat a biomarker test? Decomposing sources of variation from conditionally repeated measurements** and provides code using synthetic data. The scripts generate synthetic datasets, run model recovery and cross-validation, and create the figures used in the manuscript examples. Scripts 04–06 use synthetic data here, while the manuscript examples were based on model estimates obtained from the real dataset.
 
 ## Requirements
 
