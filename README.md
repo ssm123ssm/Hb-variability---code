@@ -1,4 +1,4 @@
-# Conditional Repeat Measurement Models (Synthetic Reproducibility)
+# When to repeat a biomarker test? Decomposing sources of variation from conditionally repeated measurements
 
 This repository accompanies the manuscript titled **When to repeat a biomarker test? Decomposing sources of variation from conditionally repeated measurements** and provides code using synthetic data. The scripts generate synthetic datasets, run model recovery and cross-validation, and creates the figures used in the manuscript examples.
 
